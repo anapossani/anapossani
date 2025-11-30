@@ -1,13 +1,26 @@
 <div align="center">
 
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anapossani&theme=transparent" />
+
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anapossani&theme=transparent" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=anapossani&theme=transparent" />
+
+</div>
+
+</div>
+
+
+<div align="center">
+
 ### 🖤 Stacks 
 ![C#](https://img.shields.io/badge/C%23-000?logo=csharp&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-1f1f1f?logo=dotnet&logoColor=white)
 ![Angular](https://img.shields.io/badge/Angular-000?logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-222?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-333?logo=typescript&logoColor=white)
 
-</div>
+
 
 
 # Oi! Eu sou a Ana ✨
@@ -50,4 +63,9 @@ Acredito que tecnologia também é sobre gente: resolver problemas reais, facili
 ## 📫 Onde me encontrar
 - LinkedIn: https://www.linkedin.com/ana-possani  
 
-Obrigada por passar por aqui — meus repositórios estão abertos, em constante construção e cheios de histórias. :)
+Obrigada por passar por aqui — meus repositórios estão abertos, em constante construção e cheios de histórias.
+
+
+
+
+
