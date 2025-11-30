@@ -1,3 +1,15 @@
+<div align="center">
+
+### 🖤 Stacks 
+![C#](https://img.shields.io/badge/C%23-000?logo=csharp&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-1f1f1f?logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-000?logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-222?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-333?logo=typescript&logoColor=white)
+
+</div>
+
+
 # Oi! Eu sou a Ana ✨
 
 Trabalho com desenvolvimento de sistemas há mais de 20 anos — e ainda me surpreendo com o quanto essa área muda, desafia e inspira.  
