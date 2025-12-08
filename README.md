@@ -61,7 +61,7 @@ Acredito que tecnologia também é sobre gente: resolver problemas reais, facili
 ---
 
 ## 📫 Onde me encontrar
-- LinkedIn: https://www.linkedin.com/ana-possani  
+- LinkedIn: https://www.linkedin.com/in/ana-possani
 
 Obrigada por passar por aqui — meus repositórios estão abertos, em constante construção e cheios de histórias.
 
